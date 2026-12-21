@@ -2,7 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#15181A">
+    android:background="#05070D">
 
 <LinearLayout
     android:orientation="vertical"
@@ -18,8 +18,8 @@
         android:padding="12dp"
         android:textSize="13sp"
         android:textStyle="bold"
-        android:textColor="#15181A"
-        android:background="#D9720A"
+        android:textColor="#FFFFFF"
+        android:background="#2563EB"
         android:visibility="gone"
         android:text="" />
 
@@ -34,17 +34,25 @@
         <View
             android:layout_width="10dp"
             android:layout_height="26dp"
-            android:background="#D9720A" />
+            android:background="#2563EB" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="10dp"
-            android:text="DeRootify"
+            android:text="SherRoot"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="#F5F5F5" />
+            android:textColor="#F8FAFC" />
     </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Remove root leftovers from your Quest"
+        android:textColor="#64748B"
+        android:textSize="14sp" />
 
     <!-- Root status -->
     <TextView
@@ -71,8 +79,8 @@
             android:id="@+id/btnRecheck"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:backgroundTint="#2A2F33"
-            android:textColor="#D9720A"
+            android:backgroundTint="#111C2E"
+            android:textColor="#93C5FD"
             android:textSize="13sp"
             android:text="RECHECK ROOT" />
 
@@ -88,8 +96,8 @@
                 android:layout_height="48dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
-                android:backgroundTint="#2A2F33"
-                android:textColor="#D9720A"
+                android:backgroundTint="#111C2E"
+                android:textColor="#93C5FD"
                 android:textSize="13sp"
                 android:visibility="gone"
                 android:text="TIRAMISU" />
@@ -100,8 +108,8 @@
                 android:layout_height="48dp"
                 android:layout_weight="1"
                 android:layout_marginStart="4dp"
-                android:backgroundTint="#D9720A"
-                android:textColor="#15181A"
+                android:backgroundTint="#2563EB"
+                android:textColor="#FFFFFF"
                 android:textStyle="bold"
                 android:textSize="13sp"
                 android:visibility="gone"
@@ -115,8 +123,8 @@
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:layout_marginTop="22dp"
-        android:backgroundTint="#D9720A"
-        android:textColor="#15181A"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
         android:textStyle="bold"
         android:textSize="15sp"
         android:text="DEROOT NOW"
@@ -136,7 +144,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="14sp"
-            android:textColor="#F5F5F5"
+            android:textColor="#F8FAFC"
             android:text="" />
 
         <ProgressBar
@@ -147,8 +155,8 @@
             android:layout_marginTop="8dp"
             android:max="100"
             android:progress="0"
-            android:progressTint="#D9720A"
-            android:progressBackgroundTint="#2A2F33" />
+            android:progressTint="#2563EB"
+            android:progressBackgroundTint="#111C2E" />
     </LinearLayout>
 
     <!-- Details disclosure -->
@@ -159,7 +167,7 @@
         android:layout_marginTop="20dp"
         android:textSize="12sp"
         android:textStyle="bold"
-        android:textColor="#D9720A"
+        android:textColor="#93C5FD"
         android:letterSpacing="0.05"
         android:text="SHOW DETAILS \u25BE" />
 
@@ -171,7 +179,7 @@
         android:background="@drawable/card_bg"
         android:fontFamily="monospace"
         android:textIsSelectable="true"
-        android:textColor="#90A4AE"
+        android:textColor="#94A3B8"
         android:textSize="12sp"
         android:lineSpacingExtra="3dp"
         android:visibility="gone"
@@ -182,7 +190,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="18dp"
-        android:textColor="#546E7A"
+        android:textColor="#64748B"
         android:textSize="12sp"
         android:text="" />
 
@@ -191,11 +199,11 @@
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:layout_marginTop="10dp"
-        android:backgroundTint="#3D211F"
-        android:textColor="#E57373"
+        android:backgroundTint="#111C2E"
+        android:textColor="#F87171"
         android:textSize="13sp"
         android:visibility="gone"
-        android:text="REMOVE DEROOTIFY TOO" />
+        android:text="REMOVE SHERROOT TOO" />
 
 </LinearLayout>
 </ScrollView>

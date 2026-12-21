@@ -1,4 +1,4 @@
-package com.derootify.app;
+package com.sherroot.app;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -87,7 +87,7 @@ public class MainActivity extends Activity {
         "/debug_ramdisk/su"
     };
 
-    private static final String GITHUB_REPO = "RandomShitTest/DeRootify";
+    private static final String GITHUB_REPO = "johnnygoodboy333-blip/SherRoot";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -132,7 +132,7 @@ public class MainActivity extends Activity {
                         .getPackageInfo(getPackageName(), 0).versionName;
                 URL url = new URL("https://api.github.com/repos/" + GITHUB_REPO + "/releases/latest");
                 HttpURLConnection conn = (HttpURLConnection) url.openConnection();
-                conn.setRequestProperty("User-Agent", "DeRootify-App");
+                conn.setRequestProperty("User-Agent", "SherRoot-App");
                 conn.setConnectTimeout(5000);
                 conn.setReadTimeout(5000);
                 if (conn.getResponseCode() != 200) return;
@@ -198,15 +198,15 @@ public class MainActivity extends Activity {
                 isRooted = rooted;
                 if (isRooted) {
                     rootStatus.setText("ROOTED  \u2014  ready to deroot");
-                    rootStatus.setBackgroundColor(0xFF1F3D24);
-                    rootStatus.setTextColor(0xFF66BB6A);
+                    rootStatus.setBackgroundColor(0xFF0B2A4A);
+                    rootStatus.setTextColor(0xFF60A5FA);
                     btnClean.setEnabled(true);
                     btnOpenManager.setVisibility(android.view.View.GONE);
                     setupGroup.setVisibility(View.GONE);
                 } else if (foundPkg != null) {
                     rootStatus.setText(foundLabel + " found, but hasn't granted access yet");
-                    rootStatus.setBackgroundColor(0xFF3D211F);
-                    rootStatus.setTextColor(0xFFE57373);
+                    rootStatus.setBackgroundColor(0xFF111C2E);
+                    rootStatus.setTextColor(0xFFF87171);
                     btnClean.setEnabled(false);
                     setupGroup.setVisibility(View.VISIBLE);
                     btnOpenManager.setText(foundLabel.toUpperCase());
@@ -217,8 +217,8 @@ public class MainActivity extends Activity {
                     });
                 } else {
                     rootStatus.setText("NOT ROOTED  \u2014  root with Tiramisu first, then recheck");
-                    rootStatus.setBackgroundColor(0xFF3D211F);
-                    rootStatus.setTextColor(0xFFE57373);
+                    rootStatus.setBackgroundColor(0xFF111C2E);
+                    rootStatus.setTextColor(0xFFF87171);
                     btnClean.setEnabled(false);
                     setupGroup.setVisibility(View.VISIBLE);
                 }
